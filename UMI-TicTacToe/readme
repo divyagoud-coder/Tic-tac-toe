@@ -1,0 +1,54 @@
+                                              TIC_TAC_TOE GAME:
+==============================================================================================================================
+---A simple and interactive TIC-TAC-TOE  game develop using html,css,javascript.
+
+---This Project is beginer friendly and demonstrates web develop concepts like DOM. manuplation,Event handlings and basic game logic.
+---In this game 2 players participated(playerX,playerO).
+---Game shows winner.
+---It contain RESET game button,after complted the game,New game button display. 
+
+Game Rules:
+=============================================================================================================================
+
+---The game is played on a 3×3 grid.
+
+---Player X starts first.
+
+---Players take turns clicking on empty cells.
+
+---The first player to align 3 marks horizontally, vertically, or diagonally wins.
+
+---If all cells are filled and no player wins, the game ends in a draw.
+
+Game Logic Overview:
+=============================================================================================================================
+
+Each cell listens for a click event
+
+The current player (X or O) is tracked using JavaScript
+
+After every move:
+
+The board state is updated
+
+Winning conditions are checked
+
+A winner or draw message is displayed
+
+Reset Functionality:
+=================================================================================================================================
+
+A Reset button clears the board
+
+Player X starts again
+
+Game state is reinitialized
+
+
+
+---
+
+Output Preview (Description):
+===================================================================================================================================
+
+A 3×3 grid appears on screen
